@@ -1,0 +1,32 @@
+[project]
+name = "agents-playground"
+version = "0.1.0"
+requires-python = ">=3.10"
+
+[tool.ruff]
+# Enable all rules (or pick specific ones)
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+# Select rules you want
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "C",   # flake8-comprehensions
+    "B",   # flake8-bugbear
+    "UP",  # pyupgrade
+]
+ignore = []
+fixable = ["ALL"]
+unfixable = []
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["F401"]  # Allow unused imports in __init__.py

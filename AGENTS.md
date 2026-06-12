@@ -14,7 +14,7 @@ Python playground for experimenting with OpenCode agent workflows.
 
 - Filenames may use French spelling (e.g., `exemple.py` not `example.py`).
 - Source code lives in `src/`.
-- Python ≥3.10, ruff for linting and formatting.
+- Python ≥3.12, ruff for linting and formatting.
 
 ## Environment
 
